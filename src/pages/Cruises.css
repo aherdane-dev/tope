@@ -1,0 +1,289 @@
+.cruises-page {
+  width: 100%;
+}
+
+/* Destinations Section */
+.destinations-section {
+  padding: 5rem 5%;
+  background-color: var(--white);
+}
+
+.destinations-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--navy);
+  margin-bottom: 3rem;
+  font-family: var(--font-heading);
+}
+
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.destination-card {
+  position: relative;
+  height: 350px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.destination-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.destination-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(10,37,64,0.9) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2rem;
+  color: white;
+}
+
+.destination-card:hover .destination-image {
+  transform: scale(1.05);
+}
+
+.destination-name {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  font-family: var(--font-heading);
+}
+
+.destination-desc {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  opacity: 0.9;
+  line-height: 1.5;
+}
+
+.destination-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.highlight-tag {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  backdrop-filter: blur(4px);
+}
+
+/* Group Travel Section */
+.group-travel-section {
+  padding: 5rem 5%;
+  background-color: var(--light-gray, #f8f9fa);
+}
+
+.group-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--navy);
+  margin-bottom: 1rem;
+  font-family: var(--font-heading);
+}
+
+.group-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--gray, #666);
+  margin-bottom: 3rem;
+}
+
+.group-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.group-card {
+  background-color: var(--navy);
+  color: white;
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.group-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 100%);
+  z-index: 1;
+}
+
+.group-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+.group-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.group-icon {
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+  display: inline-block;
+}
+
+.group-card-title {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  font-family: var(--font-heading);
+  color: var(--gold);
+}
+
+.group-card-desc {
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Cruise Lines Section */
+.cruise-lines-section {
+  padding: 5rem 5%;
+  background-color: var(--navy);
+  color: white;
+}
+
+.cruise-lines-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 3rem;
+  font-family: var(--font-heading);
+}
+
+.cruise-lines-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.cruise-line-card {
+  background-color: white;
+  color: var(--navy);
+  padding: 2rem;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.cruise-line-card:hover {
+  transform: translateY(-3px);
+}
+
+.cruise-line-name {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  font-family: var(--font-heading);
+  color: var(--navy);
+}
+
+.cruise-line-desc {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #444;
+}
+
+/* CTA Banner */
+.cta-banner {
+  padding: 5rem 5%;
+  background: linear-gradient(135deg, var(--gold) 0%, #e6b800 100%);
+  text-align: center;
+  color: var(--navy);
+}
+
+.cta-text {
+  font-size: 2.2rem;
+  font-family: var(--font-heading);
+  margin-bottom: 1rem;
+}
+
+.cta-subtext {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.cta-btn {
+  padding: 1rem 2rem;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.cta-btn-primary {
+  background-color: var(--navy);
+  color: white;
+}
+
+.cta-btn-primary:hover {
+  background-color: #0d3056;
+}
+
+.cta-btn-secondary {
+  background-color: white;
+  color: var(--navy);
+}
+
+.cta-btn-secondary:hover {
+  background-color: #f0f0f0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .group-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .destinations-grid,
+  .cruise-lines-grid {
+    grid-template-columns: 1fr;
+  }
+  .group-grid {
+    grid-template-columns: 1fr;
+  }
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  .cta-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
